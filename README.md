@@ -1,5 +1,7 @@
 # qBittorrent Missing Files Auto-Healer
 
+> **Development status:** This repository is the canonical home for future additions. The script below is still the original shell implementation; later Python-based repair work has not yet been reconciled into `main`. Read [development status and next steps](docs/DEVELOPMENT.md) before deploying or extending it. Agent guidance is in [AGENTS.md](AGENTS.md).
+
 Files often go missing on my setup for a variety of frustrating reasons. **The main reason I finally built this:** I accidentally moved a bunch of cross-seeding torrents into the same category. When I later tried to organize them by moving them into different categories, qBittorrent physically moved the underlying files for *one* of the categories, but left the other torrents completely stranded with "missing files" errors!
 
 Other common reasons include:
