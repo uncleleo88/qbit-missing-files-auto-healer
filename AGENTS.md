@@ -4,7 +4,7 @@
 
 Use https://github.com/uncleleo88/qbit-missing-files-auto-healer for all additions to the missing-file repair tool: code, tests, documentation, and change history.
 
-Read README.md and docs/DEVELOPMENT.md before changing the repair script. The script currently on main is the original shell implementation; later repair work exists outside this repository and must be reconciled before new behavior is built on top of it.
+Read README.md, docs/DEVELOPMENT.md, and CHANGELOG.md before changing the repair script. Start from the current Python-based implementation. Compare the deployed copy before deployment so newer local fixes are preserved.
 
 ## Working with Leo
 
@@ -17,7 +17,7 @@ Read README.md and docs/DEVELOPMENT.md before changing the repair script. The sc
 
 ## Repair requirements
 
-These requirements guide future changes; they are not a claim about the legacy script's current behavior.
+Preserve these requirements when changing repair behavior.
 
 - Prefer dry-run behavior by default and explicit apply for mutation.
 - Do not overwrite existing media or delete source files.
